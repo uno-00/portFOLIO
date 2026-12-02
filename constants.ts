@@ -269,7 +269,7 @@ export const WEB_APP_PROJECTS: Project[] = [
     description:
       "AI-powered gamified learning for students and teachers. Teachers generate questions with AI, schedule weekly tests, and track Bloom's-aligned progress. Students compete on leaderboards, join duo/trio/squad modes, and battle in a ranked turn-based card duel where every card is a question.",
     tags: ["React", "Node.js", "Socket.io", "AI", "Gamification", "EdTech"],
-    link: "#",
+    link: "https://alreria.vercel.app/",
     image: "/projects/agila/cover.png",
     locked: false,
     highlights: [
